@@ -1,0 +1,1 @@
+Proporcionar uma plataforma interativa que permita aos moradores de Araras pontuar e relatar problemas existentes em sua comunidade.<br> Através dessa ferramenta, os usuários poderão se unir, compartilhar informações e buscar recursos para resolver esses problemas, seja por meio de ações políticas, mobilização social ou outras formas de engajamento cívico.
