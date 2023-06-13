@@ -1,6 +1,8 @@
  O Supabase foi escolhido como o banco de dados para o nosso aplicativo devido a uma série de vantagens significativas. Sua interface intuitiva e fácil de usar, juntamente com sua escalabilidade e arquitetura moderna baseada em tecnologias como PostgreSQL e Realtime, garantem uma experiência de desenvolvimento eficiente e a capacidade de lidar com o crescimento do aplicativo.<br> Além disso, o Supabase oferece recursos avançados de segurança, integrações flexíveis com outras ferramentas e serviços, e uma relação custo-benefício favorável, com um plano gratuito e opções pagas acessíveis. Esses aspectos combinados tornam o Supabase a escolha ideal para o banco de dados do nosso aplicativo, garantindo simplicidade, escalabilidade, segurança e eficiência em sua operação.
+
 ** Modelagem  e tabelas**
-O banco de dados do app pode ser resumido em 3 tabelas<br>
+O banco de dados do app pode ser resumido em 3 tabelas
+
 **Usuários:**
 A tabela de usuários armazena as informações dos usuários registrados no aplicativo, como nome, endereço de e-mail, senha criptografada e outros detalhes relevantes. Essa tabela serve como a entidade principal para identificar e autenticar os usuários.<br>
 
