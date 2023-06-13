@@ -2,7 +2,7 @@
 
 # Modelagem  e tabelas
 <br>
-O banco de dados do app pode ser resumido em 3 tabelas<br>
+O banco de dados do app pode ser resumido em 3 tabelas:<br>
 
 **Usuários:**
 A tabela de usuários armazena as informações dos usuários registrados no aplicativo, como nome, endereço de e-mail, senha criptografada e outros detalhes relevantes. Essa tabela serve como a entidade principal para identificar e autenticar os usuários.<br>
