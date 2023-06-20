@@ -4,7 +4,7 @@
 
 1. Plano de fundo com cor clara: Optamos por um plano de fundo com cor clara para evitar cansaço visual e proporcionar uma experiência de leitura confortável. A cor clara também ajuda a destacar o conteúdo e facilita a navegação pelo aplicativo.
 
-2. Botões de ação em laranja: Escolhemos a cor laranja para os botões de ação, como "Postar", "Comentar" e "Compartilhar". O laranja foi selecionado para criar um contraste visual atraente e chamar a atenção do usuário para essas ações importantes. Essa escolha visa incentivar a interação dos usuários e tornar as funções de ação facilmente identificáveis.
+2. Botões de ação em laranja: Escolhemos a cor laranja para os botões de ação, como "Postar" e "Comentar" . O laranja foi selecionado para criar um contraste visual atraente e chamar a atenção do usuário para essas ações importantes. Essa escolha visa incentivar a interação dos usuários e tornar as funções de ação facilmente identificáveis.
 
 
 
