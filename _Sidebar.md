@@ -18,6 +18,8 @@
 
 [Metodologia Scrum](Scrum)
 
-[Glossário e Bibliografia](Glossário_e_Bibliografia)  
+[Glossário e Bibliografia](Glossário_e_Bibliografia) 
+ 
 [Segurança](Segurança)  
+
 [Perguntas Frequentes](Perguntas_Frequentes)  
