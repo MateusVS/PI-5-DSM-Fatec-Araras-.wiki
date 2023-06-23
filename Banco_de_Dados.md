@@ -2,15 +2,21 @@
 
 # Modelagem  e tabelas
 <br>
-O banco de dados do app pode ser resumido em 3 tabelas:<br>
 
-**Usuários:**
-A tabela de usuários armazena as informações dos usuários registrados no aplicativo, como nome, endereço de e-mail, senha criptografada e outros detalhes relevantes. Essa tabela serve como a entidade principal para identificar e autenticar os usuários.<br>
+O banco de dados do aplicativo pode ser resumido em 7 tabelas:
 
-**Posts:**
-A tabela de posts contém as informações relacionadas aos posts criados pelos usuários. Cada post é associado a um usuário específico por meio de uma chave estrangeira que faz referência à tabela de usuários. Dessa forma, é estabelecida uma relação de um-para-muitos entre os usuários (um usuário pode ter vários posts) e os posts (um post pertence a apenas um usuário).<br>
+**1. Usuários**: A tabela de usuários armazena as informações dos usuários registrados no aplicativo, como nome, endereço de e-mail, senha criptografada e outros detalhes relevantes. Essa tabela serve como a entidade principal para identificar e autenticar os usuários.
 
-**Categoria de Post:**
-A tabela de categoria de post é responsável por armazenar as categorias às quais um post pode pertencer, como "infraestrutura", "meio ambiente", "serviços públicos" etc. Cada post pode ser associado a uma única categoria por meio de uma chave estrangeira que faz referência à tabela de categoria de post. Essa relação estabelece uma associação de um-para-muitos entre as categorias (uma categoria pode ter vários posts) e os posts (um post pertence a apenas uma categoria).<br>
+**2. Posts:** A tabela de posts contém as informações relacionadas aos posts criados pelos usuários. Cada post é associado a um usuário específico por meio de uma chave estrangeira que faz referência à tabela de usuários. Dessa forma, é estabelecida uma relação de um-para-muitos entre os usuários (um usuário pode ter vários posts) e os posts (um post pertence a apenas um usuário).
 
-Essa estrutura de tabelas e suas relações são essenciais para o funcionamento correto do aplicativo, permitindo que os usuários criem posts associados a eles e os classifiquem em diferentes categorias. Essas informações ajudam a definir a estrutura de dados do aplicativo e fornecem uma base sólida para o desenvolvimento e gerenciamento dos dados no banco de dados.
+**3. Comentários:** A tabela de comentários armazena os comentários feitos pelos usuários em relação a um determinado post. Cada comentário está associado a um usuário e a um post específico por meio de chaves estrangeiras. Essa relação estabelece uma associação de um-para-muitos entre os usuários (um usuário pode fazer vários comentários) e os posts (um post pode ter vários comentários).
+
+**4. Likes de Posts:** A tabela de likes de posts registra os likes atribuídos pelos usuários a posts específicos. Cada registro nessa tabela está associado a um usuário e a um post por meio de chaves estrangeiras. Essa relação estabelece uma associação de muitos-para-muitos entre os usuários (um usuário pode dar likes em vários posts) e os posts (um post pode receber likes de vários usuários).
+
+**5. Likes de Comentários:** A tabela de likes de comentários registra os likes atribuídos pelos usuários a comentários específicos. Cada registro nessa tabela está associado a um usuário e a um comentário por meio de chaves estrangeiras. Essa relação estabelece uma associação de muitos-para-muitos entre os usuários (um usuário pode dar likes em vários comentários) e os comentários (um comentário pode receber likes de vários usuários).
+
+**6. Mídia de Posts:** A tabela de mídia de posts armazena informações sobre mídia (como imagens, vídeos etc.) associada a um post específico. Cada registro nessa tabela está vinculado a um post por meio de uma chave estrangeira. Essa tabela permite que os usuários adicionem mídia aos seus posts.
+
+**7. Categorias:** A tabela de categorias armazena informações sobre as categorias às quais um post pode pertencer, como "infraestrutura", "meio ambiente", "serviços públicos" etc. Cada post pode ser associado a uma ou várias categorias por meio de uma tabela intermediária que estabelece uma relação de muitos-para-muitos entre os posts e as categorias.
+
+Essa estrutura de tabelas e suas relações são essenciais para o funcionamento correto do aplicativo, permitindo que os usuários criem posts, façam comentários, atribuam likes a posts e comentários, adicionem mídia aos posts e classifiquem os posts em diferentes categorias. Essas informações ajudam a definir a estrutura de dados do aplicativo e fornecem uma base sólida para o desenvolvimento e gerenciamento dos dados no banco de dados.
