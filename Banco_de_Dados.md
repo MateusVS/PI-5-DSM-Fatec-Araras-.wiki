@@ -8,6 +8,7 @@ O banco de dados do aplicativo pode ser resumido em 7 tabelas:
 **1. Usuários**: A tabela de usuários armazena as informações dos usuários registrados no aplicativo, como nome, endereço de e-mail, senha criptografada e outros detalhes relevantes. Essa tabela serve como a entidade principal para identificar e autenticar os usuários.
 
 **2. Posts:** A tabela de posts contém as informações relacionadas aos posts criados pelos usuários. Cada post é associado a um usuário específico por meio de uma chave estrangeira que faz referência à tabela de usuários. Dessa forma, é estabelecida uma relação de um-para-muitos entre os usuários (um usuário pode ter vários posts) e os posts (um post pertence a apenas um usuário).
+![diagrama_UML](https://github.com/MateusVS/PI-5-DSM-Fatec-Araras-/assets/56054345/ce1b2493-12f0-480d-8c5a-e492a93ea1f4)
 
 **3. Comentários:** A tabela de comentários armazena os comentários feitos pelos usuários em relação a um determinado post. Cada comentário está associado a um usuário e a um post específico por meio de chaves estrangeiras. Essa relação estabelece uma associação de um-para-muitos entre os usuários (um usuário pode fazer vários comentários) e os posts (um post pode ter vários comentários).
 
