@@ -1,0 +1,8 @@
+ *  Qual é a versão atual do aplicativo?
+
+<br> A versão atual do aplicativo é a primeira. Regularmente, lançamos atualizações para melhorar a funcionalidade, corrigir problemas e adicionar novos recursos. Recomendamos que os usuários mantenham o aplicativo sempre atualizado para desfrutar da melhor experiência possível. Verifique a loja de aplicativos do seu dispositivo para baixar a versão mais recente.<br>
+*   O aplicativo requer pagamento para ser utilizado?<br>
+ <br>Não, o nosso aplicativo é totalmente gratuito para download e uso. Não há custos associados ao uso básico do aplicativo. Todos os recursos e funcionalidades principais estão disponíveis gratuitamente para todos os usuários.<br>
+* O aplicativo possui alguma conexão com o poder público para resolver os problemas identificados?
+
+<p> Não, o nosso aplicativo não possui nenhuma ligação direta ou afiliação com qualquer órgão governamental ou poder público. Somos uma plataforma independente, criada para permitir que os moradores da cidade pontuem problemas e se unam em busca de recursos para resolvê-los, sejam eles de natureza política ou não. É importante ressaltar que não podemos garantir a solução dos problemas identificados, pois essa responsabilidade recai sobre as autoridades competentes. No entanto, estamos empenhados em fornecer uma plataforma eficiente para que os usuários possam registrar, compartilhar e buscar apoio para resolver os problemas da comunidade.</p>
