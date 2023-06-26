@@ -10,10 +10,13 @@
 
 3. Organização e navegação simplificadas: Projetamos a interface para ser intuitiva e de fácil navegação. Os elementos da interface estão organizados de maneira lógica e clara, permitindo que os usuários encontrem facilmente as funcionalidades desejadas. A navegação é simplificada, com menus e botões de acesso rápido para facilitar a movimentação pelo aplicativo.
 
+**Tela para postagem**
 
 ![Post](https://github.com/MateusVS/PI-5-DSM-Fatec-Araras-/assets/56054345/8b231ec7-7d1f-442d-9a28-55f1f0404b61)
 
 
-![Cadastro](https://github.com/MateusVS/PI-5-DSM-Fatec-Araras-/assets/56054345/f4231bb6-28b0-4791-9f4c-1054f9543317) **Tela de Login**
+**Tela de Login**
+
+![Cadastro](https://github.com/MateusVS/PI-5-DSM-Fatec-Araras-/assets/56054345/f4231bb6-28b0-4791-9f4c-1054f9543317) 
 
 
