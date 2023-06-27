@@ -23,7 +23,7 @@
 
 [Metodologia Scrum](Scrum)
 
-[Glossário e Bibliografia](Glossário_e_Bibliografia) 
+[Referências](Referências) 
  
 [Segurança](Segurança)  
 
