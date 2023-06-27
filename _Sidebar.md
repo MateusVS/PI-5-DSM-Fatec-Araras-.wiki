@@ -13,6 +13,8 @@
 [Requisitos Funcionais](Requisitos_Funcionais)
 
 [Requisitos de Interface](Requisitos_de_Interface)
+[Tecnologia na nuvem](Tecnologia_na_Nuvem)
+[Aprendizado de Máquina](Aprendizado_de_Maquina)
 
 [Banco de Dados](Banco_de_Dados)
 
